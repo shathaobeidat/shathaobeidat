@@ -68,6 +68,8 @@ RESTful API for a multi-vendor e-commerce admin panel. Token-based authenticatio
 
 Matches students with companies through project opportunities and skills. CV upload with AI-powered CV parsing and skill extraction, project management and student–company collaboration.
 
+`Spring Boot` `Java 17` `Spring Security + JWT` `PostgreSQL` `Next.js` `TypeScript` `Tailwind CSS`
+
 [![SkillBridge](https://img.shields.io/badge/Explore-SkillBridge-green?style=for-the-badge&logo=github)](https://github.com/shathaobeidat/skillbridge_project)
 
 ### 🖥️ Rigex Store: PC Hardware E-Commerce (Team Project)
