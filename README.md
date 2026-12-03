@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Shatha Obeidat
 
-### Software Engineer | Full-Stack Developer | Laravel & React
+### Software Engineer | Full-Stack Developer 
 Fresh Software Engineering graduate and aspiring Full-Stack Developer with a strong foundation in software 
 development, database management, and problem-solving. Passionate about building user-friendly web 
 applications with modern front-end and back-end technologies. 
