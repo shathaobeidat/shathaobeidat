@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Shatha Obeidat 👋</h1>
-<h3 align="center">Junior Full-Stack Developer · Software Engineering Graduate · Jordan 🇯🇴</h3>
+<h1 align="center">Hi, I'm Shatha Obeidat </h1>
+<h3 align="center"> Full-Stack Developer · Software engineer </h3>
 
 <p align="center">
   I build web applications and REST APIs with <b>PHP / Laravel</b>, <b>MySQL</b> and <b>JavaScript</b>.<br/>
