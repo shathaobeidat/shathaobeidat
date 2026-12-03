@@ -56,13 +56,13 @@ Connects clients with venue owners in Jordan. Owner and admin dashboards for ven
 
 [![Convene](https://img.shields.io/badge/Explore-Convene-orange?style=for-the-badge&logo=github)](https://github.com/shathaobeidat/convene)
 
-### 🎉 Fiesta: Event Planning Marketplace
+### 🔌 E-Commerce Admin REST API
 
-Connects clients with event vendors through planning tools, themes and online booking. Admin and vendor dashboards, an AI event planner that recommends vendors and packages by event type and budget, and token-based authentication.
+RESTful API for a multi-vendor e-commerce admin panel. Token-based authentication with Laravel Sanctum, admin-only middleware and rate limiting, plus endpoints for dashboard stats, customers, vendor approval and status, categories and reviews.
 
-`Laravel` `PHP 8` `MySQL` `React.js` `Laravel API`
+`Laravel` `PHP` `MySQL` `Sanctum` `REST API` `Postman`
 
-[![Fiesta](https://img.shields.io/badge/Explore-Fiesta-blue?style=for-the-badge&logo=github)](https://github.com/shathaobeidat/master-project)
+[![API Project](https://img.shields.io/badge/Explore-API--Project-blue?style=for-the-badge&logo=github)](https://github.com/shathaobeidat/api-project)
 
 ### 🎓 SkillBridge: Student & Company Matching Platform
 
