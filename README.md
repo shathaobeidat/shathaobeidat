@@ -1,15 +1,10 @@
 # 👋 Hi, I'm Shatha Obeidat
 
 ### Software Engineer | Full-Stack Developer | Laravel & React
+Fresh Software Engineering graduate and aspiring Full-Stack Developer with a strong foundation in software 
+development, database management, and problem-solving. Passionate about building user-friendly web 
+applications with modern front-end and back-end technologies. 
 
-Fresh Software Engineering graduate (Al-Balqa Applied University, grade: **Excellent**) and Full-Stack trainee at **Orange Coding Academy**, based in Amman, Jordan 🇯🇴.
-I enjoy building user-friendly web applications end to end, from database design and REST APIs to responsive interfaces, and I like adding practical AI features to them.
-
-- 🧩 Solved **300+** competitive programming problems on Codeforces (ACM Summer Training, University of Jordan)
-- 🤝 Comfortable working in teams with Git & GitHub and Agile / Scrum basics
-- 🌍 Arabic (native) · English (professional working proficiency)
-
----
 
 ## 🛠️ Technical Skills
 
